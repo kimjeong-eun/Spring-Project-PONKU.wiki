@@ -1,5 +1,6 @@
 <div class="markdown-body">
-<div class="markdown-heading"><h1 class="heading-element">📙 List</h1><a id="user-content--member" class="anchor" aria-label="Permalink: 📙 Member" href="#-member"></a></div>
+<div class="markdown-heading">
+<h1 class="heading-element">📙 List</h1>
 <div class="markdown-heading"><h3 class="heading-element">📄 목록</h3>
 
 <h5>반응형 그리드 레이아웃 (구현중)</h5>
