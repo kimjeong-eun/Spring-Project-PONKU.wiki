@@ -17,7 +17,7 @@
 </details>
 
 <details>
-<summary>관리자로 로그인할 경우 header에 상품 등록으로 이동하는 링크가 노출됩니다. 권한이 없다면 등록할 수 없습니다.</summary>
+<summary>관리자로 로그인할 경우 header에 '상품 등록'으로 이동하는 링크가 노출됩니다. 권한이 없다면 등록할 수 없습니다.</summary>
 <br/><br/><br/>
 <p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/105c3f84-6dea-4b1c-8380-48a809838b51"/></p>
 <br/><br/><br/>
