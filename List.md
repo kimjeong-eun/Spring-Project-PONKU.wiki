@@ -4,17 +4,20 @@
 
 <h2 class="heading-element">📄 목록</h2>
 
-<h3>반응형 그리드 레이아웃 (구현중)</h3>
+<details>
+<summary>반응형 그리드 레이아웃 (구현중)</summary>
 <p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/793d795d-e8de-448b-bdaf-095b8bf54fa4"/></p>
-</div>
+</details>
 
-<h3>신상품 순, 페이지당 상품이 12개씩 노출되도록 구현</h3>
+<details>
+<summary>신상품 순, 페이지당 상품이 12개씩 노출되도록 구현</summary>
 <p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/fd54ce13-0cd6-40b5-9f98-5ff40d5f84a7"/></p>
+</details>
 
-
-<h3>관리자 아이디로 로그인한 경우, '상품 등록' 버튼 노출</h3>
+<details>
+<summary>관리자 아이디로 로그인한 경우, '상품 등록' 버튼 노출</summary>
 <p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/105c3f84-6dea-4b1c-8380-48a809838b51"/></p>
-
+</details>
 
 <details>
 <summary>상품명 클릭 시 새 탭으로 상세 보기</summary>
@@ -45,37 +48,37 @@
   "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="org.zerock.mapper.GoodsMapper">
 
-	테이블의 모든 값 읽기
-	<select id="getList" resultType="org.zerock.domain.GoodsVO">
-		<![CDATA[
-		select * from Shop_goods where gno > 0
-		]]>
-	</select>
+   테이블의 모든 값 읽기
+   <select id="getList" resultType="org.zerock.domain.GoodsVO">
+      <![CDATA[
+      select * from Shop_goods where gno > 0
+      ]]>
+   </select>
 
-	<insert id="insert">
-		insert into Shop_goods (gno, gname, price, quantity) values
-		(#{gno}, #{gname}, #{price}, #{quantity})
-	</insert>
+   <insert id="insert">
+      insert into Shop_goods (gno, gname, price, quantity) values
+      (#{gno}, #{gname}, #{price}, #{quantity})
+   </insert>
 
-	<insert id="insertWithOption">
-	 INSERT INTO Shop_goods (gno, gname, price, quantity, information, title_img, info_img) VALUES 
+   <insert id="insertWithOption">
+    INSERT INTO Shop_goods (gno, gname, price, quantity, information, title_img, info_img) VALUES 
     (#{gno}, #{gname}, #{price}, #{quantity}, #{information, jdbcType=VARCHAR}, #{title_img, jdbcType=VARCHAR}, #{info_img, jdbcType=VARCHAR})
-	</insert>
+   </insert>
 
-	gno에 해당하는 값 읽기
-	<select id="read" resultType="org.zerock.domain.GoodsVO">
-		select * from Shop_goods where gno = #{gno}
-	</select>
-	
-	<delete id="delete">
-	delete from Shop_goods where gno = #{gno}
-	</delete>
-	
-	<update id="update">
-	update Shop_goods set gname = #{gname}, price = #{price}, quantity = #{quantity}, information = #{information, jdbcType=VARCHAR},
-						  title_img  = #{title_img, jdbcType=VARCHAR}, info_img = #{info_img, jdbcType=VARCHAR}, update_date = sysdate
-						  where gno = #{gno}
-	</update>
+   gno에 해당하는 값 읽기
+   <select id="read" resultType="org.zerock.domain.GoodsVO">
+      select * from Shop_goods where gno = #{gno}
+   </select>
+   
+   <delete id="delete">
+   delete from Shop_goods where gno = #{gno}
+   </delete>
+   
+   <update id="update">
+   update Shop_goods set gname = #{gname}, price = #{price}, quantity = #{quantity}, information = #{information, jdbcType=VARCHAR},
+                    title_img  = #{title_img, jdbcType=VARCHAR}, info_img = #{info_img, jdbcType=VARCHAR}, update_date = sysdate
+                    where gno = #{gno}
+   </update>
 
 </mapper>
 
@@ -112,83 +115,83 @@ import lombok.extern.log4j.Log4j2;
 @Service
 @AllArgsConstructor //모든 파라미터를 이용하는 생성자
 public class GoodsServiceImpl implements GoodsService {
-	
-	//mapper의 context 자동 주입
-	@Setter(onMethod_ = @Autowired)
-	private GoodsMapper mapper;
-	
-	@Setter(onMethod_ = @Autowired)
-	private GoodsAttachMapper attachMapper;
-	
-	@Override
-	public GoodsVO get(String gno) { //gno에 해당하는 모든 값 출력 
-		log.info("get......" + gno);
-		
-		return mapper.read(gno);
-	}
-	
-	@Override
-	public List<GoodsVO> getList() {
-		log.info("getList......");
-		
-		return mapper.getList();
-	}
-	
-	@Override
-	public List<GoodsVO> getList(Criteria cri) {
-		log.info("getList with Criteria" + cri);
-		
-		return mapper.getListWithPaging(cri);
-	}
-	
-	@Override
-	public List<GoodsAttachVO> getAttachList(String gno) { 
-		log.info("get Attach List by gno " + gno);
-		
-		return attachMapper.findByGno(gno);
-	}
+   
+   //mapper의 context 자동 주입
+   @Setter(onMethod_ = @Autowired)
+   private GoodsMapper mapper;
+   
+   @Setter(onMethod_ = @Autowired)
+   private GoodsAttachMapper attachMapper;
+   
+   @Override
+   public GoodsVO get(String gno) { //gno에 해당하는 모든 값 출력 
+      log.info("get......" + gno);
+      
+      return mapper.read(gno);
+   }
+   
+   @Override
+   public List<GoodsVO> getList() {
+      log.info("getList......");
+      
+      return mapper.getList();
+   }
+   
+   @Override
+   public List<GoodsVO> getList(Criteria cri) {
+      log.info("getList with Criteria" + cri);
+      
+      return mapper.getListWithPaging(cri);
+   }
+   
+   @Override
+   public List<GoodsAttachVO> getAttachList(String gno) { 
+      log.info("get Attach List by gno " + gno);
+      
+      return attachMapper.findByGno(gno);
+   }
 
-	@Transactional
-	@Override
-	public void register(GoodsVO goods) {
-	    log.info("register......" + goods);
-	    
-	    mapper.insert(goods);
-	    
-	    // attachList가 null이거나 비어있는 경우 처리
-	    if (goods.getAttachList() == null || goods.getAttachList().isEmpty()) {
-	        return;
-	    }
-	    
-	    // attachList에 있는 각 attach에 gno 설정 후 삽입
-	    for (GoodsAttachVO attach : goods.getAttachList()) {
-	        if (attach != null) {
-	            attach.setGno(goods.getGno());
-	            attachMapper.insert(attach);
-	        }
-	    }
-	}
+   @Transactional
+   @Override
+   public void register(GoodsVO goods) {
+       log.info("register......" + goods);
+       
+       mapper.insert(goods);
+       
+       // attachList가 null이거나 비어있는 경우 처리
+       if (goods.getAttachList() == null || goods.getAttachList().isEmpty()) {
+           return;
+       }
+       
+       // attachList에 있는 각 attach에 gno 설정 후 삽입
+       for (GoodsAttachVO attach : goods.getAttachList()) {
+           if (attach != null) {
+               attach.setGno(goods.getGno());
+               attachMapper.insert(attach);
+           }
+       }
+   }
 
 
-	@Override
-	public boolean modify(GoodsVO goods) {
-		
-		log.info("modify......" + goods);
-		return mapper.update(goods) == 1;
-	}
+   @Override
+   public boolean modify(GoodsVO goods) {
+      
+      log.info("modify......" + goods);
+      return mapper.update(goods) == 1;
+   }
 
-	@Override
-	public boolean remove(String gno) {
-		log.info("remove......" + gno);
-		
-		return mapper.delete(gno) == 1; //delete() == 1(성공)이면 T
-	}
+   @Override
+   public boolean remove(String gno) {
+      log.info("remove......" + gno);
+      
+      return mapper.delete(gno) == 1; //delete() == 1(성공)이면 T
+   }
 
-	@Override
-	public boolean remove(long gno) {
-		// TODO Auto-generated method stub
-		return false;
-	}
+   @Override
+   public boolean remove(long gno) {
+      // TODO Auto-generated method stub
+      return false;
+   }
 }
 
 ```
