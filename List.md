@@ -4,19 +4,17 @@
 <div class="markdown-heading">
 <h2 class="heading-element">📄 목록</h2>
 <div class="markdown-heading">
-<h5>반응형 그리드 레이아웃 (구현중)</h5>
+<h3>반응형 그리드 레이아웃 (구현중)</h3>
 <p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/793d795d-e8de-448b-bdaf-095b8bf54fa4"/></p>
 </div>
 
-<details>
-<summary>신상품 순, 페이지당 상품이 12개씩 노출되도록 구현</summary>
+<h3>신상품 순, 페이지당 상품이 12개씩 노출되도록 구현</h3>
 <p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/fd54ce13-0cd6-40b5-9f98-5ff40d5f84a7"/></p>
-</details>
 
-<details>
-<summary>관리자 아이디로 로그인한 경우, '상품 등록' 버튼 노출</summary>
+
+<h3>관리자 아이디로 로그인한 경우, '상품 등록' 버튼 노출</h3>
 <p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/105c3f84-6dea-4b1c-8380-48a809838b51"/></p>
-</details>
+
 
 <details>
 <summary>상품명 클릭 시 새 탭으로 상세 보기</summary>
