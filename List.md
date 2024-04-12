@@ -1,6 +1,32 @@
 <div class="markdown-body">
                 <div class="markdown-heading"><h1 class="heading-element">📙 List</h1><a id="user-content--member" class="anchor" aria-label="Permalink: 📙 Member" href="#-member"></a></div>
 <div class="markdown-heading"><h3 class="heading-element">📄 목록</h3><a id="user-content-️-목록" class="anchor" aria-label="Permalink:목록" href="#️-회원-가입"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+
+
+<p>반응형 그리드 레이아웃 (구현중)</p>
+<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/793d795d-e8de-448b-bdaf-095b8bf54fa4"/></p>
+
+
+<details>
+<summary>신상품 순, 페이지당 상품이 12개씩 노출되도록 구현</summary>
+<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/fd54ce13-0cd6-40b5-9f98-5ff40d5f84a7"/></p>
+</details>
+
+<details>
+<summary>관리자 아이디로 로그인한 경우, '상품 등록' 버튼 노출</summary>
+<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/105c3f84-6dea-4b1c-8380-48a809838b51"/></p>
+</details>
+
+<details>
+<summary>상품명 클릭 시 새 탭으로 상세 보기</summary>
+<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/5e664e39-011c-4288-bb73-e870631ae785"/></p>
+</details>
+
+
+
+<div class="markdown-body">
+<div class="markdown-heading"><h1 class="heading-element">⚒ Admin</h1><a id="user-content--member" class="anchor" aria-label="Permalink: ⚒ Admin" href="#-member"></a></div>
+
 <ul>
 <li>관리자로 로그인할 경우 헤더에 '상품 등록' 버튼을 보이게 하여, 클릭 시 이동할 수 있습니다. 또, 권한이 없다면 등록할 수 없습니다.</li>
 <li>신상품 순, 페이지당 상품이 n개씩 노출되도록 구현하였습니다. (구현중)</li>
@@ -189,32 +215,7 @@ public class hello {
 </div>
 </details>
 
-<div class="markdown-heading"><h3 class="heading-element">📷 View</h3><a id="user-content--view" class="anchor" aria-label="Permalink: 📷 View" href="#-view"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 
-<details>
-<summary>반응형 그리드 레이아웃 (구현중)</summary>
-<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/793d795d-e8de-448b-bdaf-095b8bf54fa4"/></p>
-</details>
-
-<details>
-<summary>신상품 순, 페이지당 상품이 12개씩 노출되도록 구현</summary>
-<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/fd54ce13-0cd6-40b5-9f98-5ff40d5f84a7"/></p>
-</details>
-
-<details>
-<summary>관리자 아이디로 로그인한 경우, '상품 등록' 버튼 노출</summary>
-<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/105c3f84-6dea-4b1c-8380-48a809838b51"/></p>
-</details>
-
-<details>
-<summary>상품명 클릭 시 새 탭으로 상세 보기</summary>
-<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/5e664e39-011c-4288-bb73-e870631ae785"/></p>
-</details>
-
-
-
-<div class="markdown-body">
-<div class="markdown-heading"><h1 class="heading-element">⚒ Admin</h1><a id="user-content--member" class="anchor" aria-label="Permalink: ⚒ Admin" href="#-member"></a></div>
 
 <div class="markdown-heading"><h3 class="heading-element">✏ 등록 </h3><a id="user-content-️-mypage회원-정보-수정" class="anchor" aria-label="Permalink: ✏ 관리자" href="#️-mypage회원-정보-수정"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul>
