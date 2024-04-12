@@ -1,9 +1,9 @@
 <div class="markdown-body">
 
 <h1 class="heading-element">📙 List</h1>
-<div class="markdown-heading">
+
 <h2 class="heading-element">📄 목록</h2>
-<div class="markdown-heading">
+
 <h3>반응형 그리드 레이아웃 (구현중)</h3>
 <p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/793d795d-e8de-448b-bdaf-095b8bf54fa4"/></p>
 </div>
