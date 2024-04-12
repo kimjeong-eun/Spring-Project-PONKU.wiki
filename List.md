@@ -6,7 +6,8 @@
 
 <details>
 <summary>반응형 그리드 레이아웃 (구현중)</summary>
-<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/793d795d-e8de-448b-bdaf-095b8bf54fa4"/></p>
+<p></p>
+<img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/793d795d-e8de-448b-bdaf-095b8bf54fa4"/>
 </details>
 
 <details>
