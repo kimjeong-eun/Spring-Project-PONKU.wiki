@@ -194,7 +194,7 @@ public class hello {
 
 <details>
 <summary>신상품 순, 페이지당 상품이 12개씩 노출되도록 구현</summary>
-<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/cd19b0d7-2ddf-4d8a-bcc6-2df31be33427"/></p>
+<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/fd54ce13-0cd6-40b5-9f98-5ff40d5f84a7"/></p>
 </details>
 
 <details>
