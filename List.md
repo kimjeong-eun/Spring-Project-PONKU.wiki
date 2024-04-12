@@ -219,7 +219,7 @@ public class hello {
 
 
 <div class="markdown-body">
-<div class="markdown-heading"><h1 class="heading-element">⚒ Admin</h1><a id="user-content--member" class="anchor" aria-label="Permalink: ⚒ Admin" href="#-member"></a></div>
+<div class="markdown-heading"><h1 class="heading-element">⚒ Admin 관리자 </h1><a id="user-content--member" class="anchor" aria-label="Permalink: ⚒ Admin" href="#-member"></a></div>
 
 
 
