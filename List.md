@@ -1,12 +1,12 @@
 <div class="markdown-body">
-<div class="markdown-heading"></div>
+<div class="markdown-heading">
 <h1 class="heading-element">📙 List</h1>
-<div class="markdown-heading"></div>
+<div class="markdown-heading">
 <h3 class="heading-element">📄 목록</h3>
-
+<div class="markdown-heading">
 <h5>반응형 그리드 레이아웃 (구현중)</h5>
 <p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/793d795d-e8de-448b-bdaf-095b8bf54fa4"/></p>
-
+</div>
 
 <details>
 <summary>신상품 순, 페이지당 상품이 12개씩 노출되도록 구현</summary>
