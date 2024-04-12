@@ -1,8 +1,6 @@
 <div class="markdown-body">
 
-<h1 class="heading-element">📙 List</h1>
-
-<h2 class="heading-element">📄 목록</h2>
+<h1 class="heading-element">📙 List 목록</h1>
 
 <details>
 <summary>반응형 그리드 레이아웃 (구현중)</summary>
