@@ -199,7 +199,7 @@ public class hello {
 
 <details>
 <summary>관리자 아이디로 로그인한 경우, '상품 등록' 버튼 노출</summary>
-<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/67a6f176-1fb2-4347-b6a6-0e063c5c2d3a"/></p>
+<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/d6282287-e92b-4e54-b832-d47941f58886"/></p>
 </details>
 
 <details>
