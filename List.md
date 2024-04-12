@@ -1,5 +1,5 @@
 <div class="markdown-body">
-<div class="markdown-heading">
+
 <h1 class="heading-element">📙 List</h1>
 <div class="markdown-heading">
 <h2 class="heading-element">📄 목록</h2>
