@@ -204,7 +204,7 @@ public class hello {
 
 <details>
 <summary>상품명 클릭 시 새 탭으로 상세 보기</summary>
-<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/e6747dac-db4b-482b-a94f-0bdc1597441f"/></p>
+<p><img src="https://github.com/kimjeong-eun/shopProject/assets/159993625/5e664e39-011c-4288-bb73-e870631ae785"/></p>
 </details>
 
 <div class="markdown-body">
